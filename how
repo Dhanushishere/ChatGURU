@@ -1,0 +1,13 @@
+How to Run
+
+Backend:
+cd backend
+source venv/bin/activate
+python manage.py runserver
+
+Frontend:
+cd frontend
+npm install
+npm run dev
+
+Open browser at http://localhost:5173.
